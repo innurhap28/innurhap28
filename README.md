@@ -6,6 +6,8 @@
 
 Student interested in software development, developer tools, and computer vision.
 
+Now studying in Codyssey Seoul
+
 ## Notes
 
 [TIL](https://github.com/innurhap28/TIL) - Today I Learned .. 
