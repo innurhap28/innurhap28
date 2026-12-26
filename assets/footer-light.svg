@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="36" viewBox="0 0 720 36" role="img" aria-labelledby="title desc">
+  <title id="title">@innurhap28 / s.hyun-dev</title>
+  <desc id="desc">Profile signature.</desc>
+
+  <path d="M0 1h720" stroke="#D0D7DE"/>
+  <rect x="0" y="15" width="7" height="7" fill="#FFD463"/>
+  <text x="17" y="25" fill="#525B66" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" font-weight="400" >@innurhap28</text>
+  <text x="720" y="25" fill="#14171A" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="end">s.hyun-dev</text>
+ 
+</svg>
