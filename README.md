@@ -6,8 +6,8 @@
 
 Student interested in software development, developer tools, and computer vision.
 
-Studying at Codyssey Seoul
-Major in Physics at Konkuk University
+- Studying at Codyssey Seoul
+- Majoring in Physics at Konkuk University
 
 ## Notes
 
